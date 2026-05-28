@@ -1,0 +1,227 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* CORPO da pagina  */
+body {
+    font-family: Arial, sans-serif;
+    background: rgb(255, 255, 255); /* FUNDO VERMELHO */
+    color: #000000;
+    background-color: rgb(0, 21, 103);/*COLOCAR A COR DO FUNDO*/
+    margin: 0;
+}
+
+/* TOPO COLORIDO de verde  */
+.topo {
+    position: relative;
+    background: linear-gradient(135deg, #00ff55, #00758a, #00ff55);
+    padding: 70px 20px;
+    text-align: center;
+    border-bottom-left-radius: 35px;
+    border-bottom-right-radius: 35px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15); }
+   
+
+/* EFEITO FUNDO para a imagem ficar interativa*/
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(255,255,255,0.10), transparent 70%);
+    top: 0;
+    left: 0;
+}
+.topo-conteudo {
+    position: relative;
+    z-index: 2;
+}
+/* TÍTULO */
+h1 {
+    color: white;
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+/* MENU */
+.menu {
+    margin-top: 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    padding: 10px 18px;
+    border-radius: 30px;
+    background: rgba(255,255,255,0.12);
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    background: white;
+    color: #1d3557;
+}
+
+/* ÁREA PRINCIPAL */
+.conteudo {
+    width: 97%;
+    max-width: 1450px;
+    margin: 35px auto;
+}
+
+/* CARDS são os blocos  */
+.card {
+    background: white;
+    padding: 40px;
+    margin-bottom: 25px;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+/*ter o efeito de fundo para a pagina ficar interativa */
+.card:hover {
+    transform: translateY(-4px);
+}
+
+/* TÍTULOS */
+h2 {
+    text-align: center;
+    color: #000000;
+    font-size: 30px;
+    margin-bottom: 25px;
+    position: relative;
+}
+
+h2::after {
+    content: "";
+    width: 70px;
+    height: 4px;
+    background: #000000;
+    display: block;
+    margin: 10px auto 0;
+    border-radius: 10px;
+}
+
+/* PARÁGRAFOS */
+p {
+  font-size: 18px;
+    line-height: 2;
+    color: #444;
+    margin-bottom: 20px;
+}
+
+/* LISTAS */
+ul {
+    padding-left: 22px;
+}
+
+li {
+    margin-bottom: 18px;
+    line-height: 1.8;
+}
+
+/* IMAGENS GERAIS */
+img {
+    width: 100%;
+    max-width: 450px;
+    display: block;
+    margin: 18px auto;
+    border-radius: 14px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+img:hover {
+    transform: scale(1.03);
+}
+
+/* IMAGENS NOVAS DOS PARÁGRAFOS */
+.imagem-extra {
+    max-width: 520px;
+    margin: 20px auto 35px auto;
+    border: 4px solid #ffffff;
+}
+
+/* BOTÃO */
+.botao-relatos {
+    display: block;
+    width: fit-content;
+    margin: 30px auto 50px;
+    padding: 15px 28px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 17px;
+    border-radius: 40px;
+    background: linear-gradient(135deg, #009292, #00722c);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+/*serve para deixar interativo */
+.botao-relatos:hover {
+    transform: scale(1.05);
+}
+
+/* serve para ajustar a imagem e os textos para o celular */
+@media (max-width: 768px) {
+
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    .menu a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .card {
+        padding: 22px;
+    }
+
+    .conteudo {
+        width: 95%;
+    }
+
+    .imagem-extra {
+        max-width: 100%;
+    }
+}
+
+.carrossel {
+    position: relative;
+    max-width: 520px;
+    margin: 20px auto;
+}
+
+.slide {
+    display: none;
+}
+
+.slide.ativo {
+    display: block;
+}
+
+.seta {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: black;
+    color: rgb(0, 255, 55);
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+.esquerda { left: -35px; }
+.direita { right: -30px; }
+
